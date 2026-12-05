@@ -1,25 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="536" viewBox="0 0 900 536" role="img" aria-labelledby="t d" xml:space="preserve">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="702" viewBox="0 0 900 702" role="img" aria-labelledby="t d" xml:space="preserve">
 <title id="t">achma@learning — fastfetch</title>
-<desc id="d">A terminal running fastfetch. Quote: “The universe and everything in it can be used as tools — but you need a method, or tools, to use it…”</desc>
+<desc id="d">A terminal running fastfetch. Quote: “The universe and everything in it can be used as tools — but you need a method, or tools, to use it…” Then: make clean &amp;&amp; make good — “The goal is to try to do good, knowing that, as humans, we are destructive. What makes the difference: those who construct after they destruct — with the intention of good.”</desc>
 <style>
 text{font-family:'JetBrains Mono','SF Mono',ui-monospace,'Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:14px;fill:#c8d3f5;white-space:pre}
 .b{font-weight:700}.k{fill:#82aaff;font-weight:700}.dim{fill:#5c6584}.cy{fill:#86e1fc;font-weight:700}.pr{fill:#c099ff;font-weight:700}
 .q{fill:#ffc777;font-style:italic}.qe{fill:#ffc777;font-style:italic;font-weight:800}
-.bar{font-size:12.5px;fill:#5c6584}.typer{opacity:0}
+.bar{font-size:12.5px;fill:#5c6584}.typer,.typer2{opacity:0}
+.m{font-style:italic}.mg{fill:#c3e88d;font-style:italic;font-weight:800}.mr{fill:#ff757f;font-style:italic;font-weight:800}
+.mk{fill:#5c6584}.mkr{fill:#ff757f}.mkg{fill:#c3e88d}
 @media (prefers-reduced-motion:no-preference){
 .typer{animation:type 0.72s steps(9,end) 0.55s backwards}
+.typer2{animation:type2 0.97s steps(23,end) 3.10s backwards}
 .row{animation:rowin .34s cubic-bezier(.2,.7,.3,1) both}
 .blink{animation:blink 1.06s step-end infinite}
 @keyframes type{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(77.6px)}}
+@keyframes type2{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(195.2px)}}
 @keyframes rowin{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 @keyframes blink{50%{opacity:0}}
 }
 </style>
-<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity=".28"/></filter></defs>
-<rect x="14" y="14" width="872" height="507.8" rx="11" fill="#0f111a" filter="url(#sh)"/>
+<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="115%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity=".28"/></filter></defs>
+<rect x="14" y="14" width="872" height="673.5" rx="11" fill="#0f111a" filter="url(#sh)"/>
+<rect x="14" y="14" width="872" height="673.5" rx="11" fill="#0f111a"/>
 <path d="M14 52 V25 a11 11 0 0 1 11 -11 H875 a11 11 0 0 1 11 11 V52 Z" fill="#0b0d14"/>
 <line x1="14" y1="52.5" x2="886" y2="52.5" stroke="#262b3b"/>
-<rect x="14.5" y="14.5" width="871" height="506.8" rx="10.5" fill="none" stroke="#262b3b"/>
+<rect x="14.5" y="14.5" width="871" height="672.5" rx="10.5" fill="none" stroke="#262b3b"/>
 <circle cx="36" cy="33.0" r="6" fill="#ff5f57"/>
 <circle cx="56" cy="33.0" r="6" fill="#febc2e"/>
 <circle cx="76" cy="33.0" r="6" fill="#28c840"/>
@@ -58,6 +63,15 @@ text{font-family:'JetBrains Mono','SF Mono',ui-monospace,'Cascadia Code',Menlo,C
 <g class="row" style="animation-delay:2.08s"><text x="212.0 220.4 228.8 237.2" y="394.2" fill="#3b3470" style="fill:#3b3470">''''</text><text x="447.2" y="394.2"><tspan class="q"> to use it…”</tspan></text></g>
 <g class="row" style="animation-delay:2.17s"><text x="136.4" y="433.2" fill="#5c6584" style="fill:#5c6584">.</text><rect x="447.2" y="417.9" width="25.5" height="19.8" fill="#1b1e2d"/><rect x="472.4" y="417.9" width="25.5" height="19.8" fill="#ff757f"/><rect x="497.6" y="417.9" width="25.5" height="19.8" fill="#c3e88d"/><rect x="522.8" y="417.9" width="25.5" height="19.8" fill="#ffc777"/><rect x="548.0" y="417.9" width="25.5" height="19.8" fill="#82aaff"/><rect x="573.2" y="417.9" width="25.5" height="19.8" fill="#c099ff"/><rect x="598.4" y="417.9" width="25.5" height="19.8" fill="#86e1fc"/><rect x="623.6" y="417.9" width="25.5" height="19.8" fill="#a9b4dc"/></g>
 <g class="row" style="animation-delay:2.21s"><text x="86.0" y="452.7" fill="#c8d3f5" style="fill:#c8d3f5">.</text><text x="279.2" y="452.7" fill="#c8d3f5" style="fill:#c8d3f5">.</text><rect x="447.2" y="437.4" width="25.5" height="19.8" fill="#444a73"/><rect x="472.4" y="437.4" width="25.5" height="19.8" fill="#ff98a4"/><rect x="497.6" y="437.4" width="25.5" height="19.8" fill="#d7f2b0"/><rect x="522.8" y="437.4" width="25.5" height="19.8" fill="#ffdca0"/><rect x="548.0" y="437.4" width="25.5" height="19.8" fill="#a8c4ff"/><rect x="573.2" y="437.4" width="25.5" height="19.8" fill="#d6b8ff"/><rect x="598.4" y="437.4" width="25.5" height="19.8" fill="#b4efff"/><rect x="623.6" y="437.4" width="25.5" height="19.8" fill="#e4e9ff"/></g>
+<!-- second command: make clean && make good -->
+<g class="row" style="animation-delay:2.70s"><text y="489.8"><tspan class="cy" x="44.0">~</tspan><tspan class="pr" x="60.8">❯</tspan><tspan x="77.6 86.0 94.4 102.8 111.2 119.6 128.0 136.4 144.8 153.2 161.6 170.0 178.4 186.8 195.2 203.6 212.0 220.4 228.8 237.2 245.6 254.0 262.4">make clean &amp;&amp; make good</tspan></text><g class="typer2" opacity="0"><rect x="76.6" y="474.8" width="197.2" height="20" fill="#0f111a"/><rect x="77.6" y="476.8" width="8.4" height="17" fill="#c8d3f5" opacity=".85"/></g></g>
+<g class="row" style="animation-delay:4.27s"><text x="44" y="509.2"><tspan class="mkr">rm</tspan><tspan class="mk"> -rf build/</tspan></text></g>
+<g class="row" style="animation-delay:4.45s"><text x="44" y="528.8"><tspan class="mkg">cc</tspan><tspan class="mk"> -o good intention.c</tspan></text></g>
+<!-- message -->
+<g class="row" style="animation-delay:4.79s"><text x="44" y="560.0"><tspan class="m">“The goal is to try to do </tspan><tspan class="mg">good</tspan><tspan class="m">,</tspan></text></g>
+<g class="row" style="animation-delay:4.88s"><text x="44" y="579.5"><tspan class="m"> knowing that, as humans, we are </tspan><tspan class="mr">destructive</tspan><tspan class="m">.</tspan></text></g>
+<g class="row" style="animation-delay:4.96s"><text x="44" y="599.0"><tspan class="m"> What makes the difference: those who </tspan><tspan class="mg">construct</tspan></text></g>
+<g class="row" style="animation-delay:5.05s"><text x="44" y="618.5"><tspan class="m"> after they </tspan><tspan class="mr">destruct</tspan><tspan class="m"> — with the intention of </tspan><tspan class="mg">good</tspan><tspan class="m">.”</tspan></text></g>
 <!-- final prompt -->
-<g class="row" style="animation-delay:2.41s"><text y="489.8"><tspan class="cy" x="44.0">~</tspan><tspan class="pr" x="60.8">❯</tspan></text><rect class="blink" x="77.6" y="476.8" width="8.4" height="17" fill="#c8d3f5" opacity=".85"/></g>
+<g class="row" style="animation-delay:5.50s"><text y="655.5"><tspan class="cy" x="44.0">~</tspan><tspan class="pr" x="60.8">❯</tspan></text><rect class="blink" x="77.6" y="642.5" width="8.4" height="17" fill="#c8d3f5" opacity=".85"/></g>
 </svg>
